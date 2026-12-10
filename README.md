@@ -46,10 +46,10 @@ WorkBuddy / 支持 Agent Skills 结构的宿主，把仓库放进 skills 目录�
 
 ```bash
 # 用户级（所有项目可用）
-git clone https://github.com/<you>/cast-card.git ~/.workbuddy/skills/cast-card
+git clone https://github.com/linppandtai/cast-card.git ~/.workbuddy/skills/cast-card
 
 # 项目级（只在当前仓库生效）
-git clone https://github.com/<you>/cast-card.git .workbuddy/skills/cast-card
+git clone https://github.com/linppandtai/cast-card.git .workbuddy/skills/cast-card
 ```
 
 `SKILL.md` 用的是通用 Agent Skills 结构，Claude Code 等宿主也能直接读取；渲染脚本不依赖任何宿主，单独跑也行。
